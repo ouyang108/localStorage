@@ -1,0 +1,423 @@
+:root {
+  font-family: "DM Sans", "Noto Sans SC", sans-serif;
+  color: #25313b;
+  background: #f6f8f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-size: 13px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 440px;
+  min-height: 500px;
+}
+.popup-shell {
+  width: 460px;
+  min-height: 560px;
+  padding: 23px 25px 14px;
+  background: #f7f9fa;
+}
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #e5eaed;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: #1e5450;
+  color: #e4f2eb;
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  box-shadow: 0 3px 8px #214b3c21;
+}
+.eyebrow {
+  margin: 0 0 3px;
+  color: #86939d;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 1.15px;
+}
+.popup-header h1 {
+  margin: 0;
+  color: #20313a;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: 0.1px;
+}
+.settings-button {
+  margin-left: auto;
+}
+.page-context {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 41px;
+  margin-top: 13px;
+  padding: 0 11px;
+  border: 1px solid #e7ecee;
+  border-radius: 8px;
+  background: #fff;
+}
+.context-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5c9d76;
+  box-shadow: 0 0 0 3px #e7f3ea;
+}
+.context-label {
+  flex: none;
+  color: #87939b;
+  font-size: 10px;
+}
+.context-url {
+  overflow: hidden;
+  color: #40525b;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-top: 11px;
+}
+.overview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-height: 65px;
+  padding: 10px 12px;
+  border: 1px solid #e7ecee;
+  border-radius: 9px;
+  background: #fff;
+}
+.overview-card span {
+  color: #89969d;
+  font-size: 10px;
+}
+.overview-card strong {
+  color: #29413f;
+  font-family: "DM Mono", monospace;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+}
+.overview-card .state-label {
+  font-family: "DM Sans", "Noto Sans SC", sans-serif;
+  font-size: 12px;
+}
+.overview-card .paused {
+  color: #bd8750;
+}
+.permission-strip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  margin-top: 11px;
+  padding: 10px 13px;
+  border: 1px solid #f0e2c8;
+  border-radius: 9px;
+  background: #fffaf1;
+}
+.permission-strip.granted {
+  border-color: #dcebe0;
+  background: #f5faf6;
+}
+.permission-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+}
+.permission-copy strong {
+  color: #514a3e;
+  font-size: 11px;
+  font-weight: 600;
+}
+.permission-copy span {
+  color: #928873;
+  font-size: 9px;
+}
+.permission-strip.granted .permission-copy strong {
+  color: #456852;
+}
+.permission-strip.granted .permission-copy span {
+  color: #82988a;
+}
+.permission-check {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e5f2e9;
+  color: #508263;
+  font-size: 13px;
+}
+.actions-panel {
+  margin-top: 19px;
+}
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.section-heading h2 {
+  margin: 0;
+  color: #25353d;
+  font-size: 14px;
+  font-weight: 650;
+}
+.hint-label {
+  color: #9aa5aa;
+  font-size: 9px;
+}
+.action-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.button-symbol {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+  background: #dcefe3;
+  color: #4a8062;
+  font-size: 17px;
+}
+.mapping-section {
+  margin-top: 19px;
+}
+.compact-heading {
+  margin-bottom: 7px;
+}
+.mapping-list {
+  overflow: hidden;
+  border: 1px solid #e7ecee;
+  border-radius: 9px;
+  background: #fff;
+}
+.mapping-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 69px;
+  padding: 11px 12px;
+  border-bottom: 1px solid #eff1f2;
+}
+.mapping-row:last-child {
+  border-bottom: 0;
+}
+.mapping-info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+.mapping-info strong {
+  overflow: hidden;
+  color: #35474c;
+  font-family: "DM Mono", "Noto Sans SC", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mapping-info span {
+  color: #849198;
+  font-size: 9px;
+}
+.mapping-info small {
+  color: #a0a9ad;
+  font-size: 8px;
+}
+.empty-state {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 24px 12px;
+  border: 1px dashed #d9e1e3;
+  border-radius: 9px;
+  background: #fff;
+}
+.empty-icon {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #e3e9e8;
+  border-radius: 9px;
+  color: #639078;
+  font-size: 21px;
+}
+.empty-state strong {
+  margin-top: 8px;
+  color: #4f5c60;
+  font-size: 11px;
+}
+.empty-state > span {
+  margin-top: 4px;
+  color: #929da1;
+  font-size: 9px;
+}
+.popup-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  color: #a2aaad;
+  font-size: 8px;
+}
+.popup-footer span:last-child {
+  font-family: "DM Mono", monospace;
+  letter-spacing: 0.4px;
+}
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 250px;
+  color: #8b969a;
+  font-size: 12px;
+}
+/* 扩大弹窗内容，让常用状态和操作按钮更容易辨认。 */
+:root {
+  font-size: 15px;
+}
+body {
+  min-width: 500px;
+  min-height: 600px;
+}
+.popup-shell {
+  width: 520px;
+  min-height: 620px;
+  padding: 27px 29px 17px;
+}
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  font-size: 14px;
+}
+.popup-header h1 {
+  font-size: 20px;
+}
+.eyebrow {
+  font-size: 10px;
+}
+.page-context {
+  height: 46px;
+  margin-top: 15px;
+}
+.context-label {
+  font-size: 11px;
+}
+.context-url {
+  font-size: 11px;
+}
+.overview-card {
+  min-height: 74px;
+  padding: 12px 14px;
+}
+.overview-card span {
+  font-size: 11px;
+}
+.overview-card strong {
+  font-size: 21px;
+}
+.permission-strip {
+  min-height: 66px;
+  padding: 12px 15px;
+}
+.permission-copy strong {
+  font-size: 12px;
+}
+.permission-copy span {
+  font-size: 10px;
+}
+.section-heading h2 {
+  font-size: 16px;
+}
+.hint-label {
+  font-size: 10px;
+}
+
+.mapping-row {
+  min-height: 78px;
+  padding: 13px 14px;
+}
+.mapping-info strong {
+  font-size: 12px;
+}
+.mapping-info span {
+  font-size: 10px;
+}
+.mapping-info small {
+  font-size: 9px;
+}
+.popup-footer {
+  font-size: 9px;
+}
+.popup-config-select {
+  margin-left: auto;
+}
+.popup-config-select + .settings-button {
+  margin-left: 4px;
+}
+/* 放大弹窗中的灰色说明、状态标签和辅助信息，保持映射长文本可读。 */
+:root {
+  font-size: 17px;
+}
+.context-label,
+.overview-card span,
+.permission-copy span,
+.hint-label,
+.action-buttons small,
+.mapping-info span,
+.mapping-info small,
+.popup-footer,
+.empty-state > span {
+  font-size: 12px;
+}
+.popup-header .eyebrow {
+  font-size: 11px;
+}
+.popup-header h1 {
+  font-size: 21px;
+}
+.mapping-info strong {
+  font-size: 14px;
+}
+.section-heading h2 {
+  font-size: 17px;
+}
+.overview-card strong {
+  font-size: 23px;
+}
+.permission-copy strong {
+  font-size: 14px;
+}
+.context-url {
+  font-size: 12px;
+}
